@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600">
+  <rect width="1200" height="1600" fill="#080c0f"/>
+  <rect x="80" y="80" width="1040" height="1440" rx="36" fill="#202a2d"/>
+  <circle cx="330" cy="430" r="240" fill="#8ca4bb" fill-opacity="0.28"/>
+  <path d="M160 1240 C350 980, 700 960, 1010 1200" stroke="#8ca4bb" stroke-width="8" fill="none" stroke-opacity="0.45"/>
+  <path d="M170 1320 C380 1120, 760 1070, 1010 1320" stroke="#ffffff" stroke-width="3" fill="none" stroke-opacity="0.16"/>
+  <rect x="180" y="200" width="760" height="120" rx="24" fill="#ffffff" fill-opacity="0.06"/>
+  <text x="220" y="280" fill="#ffffff" font-family="Poppins, Arial, sans-serif" font-size="54" font-weight="700">Boat on water</text>
+  <text x="220" y="340" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="30" fill-opacity="0.68">Gentle movement</text>
+  <rect x="220" y="1400" width="270" height="4" rx="2" fill="#8ca4bb" fill-opacity="0.65"/>
+</svg>
