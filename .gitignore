@@ -2,3 +2,4 @@
 **/node_modules
 *.log
 /our-story-site/.git
+/our-story-site/.git-our-story-site-backup
